@@ -1,0 +1,27 @@
+{
+  "name": "virtual-stock-game",
+  "version": "1.0.0",
+  "description": "Virtual Stock Market Simulation Game",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "mocha tests/**/*.test.js --timeout 10000",
+    "test:backend": "mocha tests/backend/*.test.js --timeout 10000",
+    "test:frontend": "mocha tests/frontend/*.test.js --timeout 10000"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "sqlite3": "^5.1.6",
+    "cors": "^2.8.5",
+    "ws": "^8.14.2"
+  },
+  "devDependencies": {
+    "mocha": "^10.2.0",
+    "chai": "^4.3.10",
+    "chai-http": "^4.4.0",
+    "supertest": "^6.3.3",
+    "jsdom": "^22.1.0",
+    "sinon": "^16.1.0"
+  }
+}
